@@ -39,6 +39,8 @@ version. Newer versions warn about the mismatch and may fail to load the model.
 | File | Purpose |
 |---|---|
 | `run1.py` | Streamlit app |
+| `features.py` | Encodes one application into the model's 16 columns, exactly as the notebook did |
+| `test_features.py` | Checks the app's encoding against the notebook's on all 614 training rows (`python test_features.py`) |
 | `loan_prediction.ipynb` | Data exploration, preprocessing and model training |
 | `RF.sav` | Trained random forest (pickle) |
 | `train.csv`, `test.csv` | Loan applications (labelled / unlabelled) |
